@@ -1,0 +1,1657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dreamcart.pk — Online Shopping Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Announcement -->
+  <div class="announcement-bar">
+    Cash on Delivery available across Pakistan &bull; Free delivery on orders above Rs. 3,500
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Dreamcart.pk Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="20" r="1.5" />
+            <circle cx="17" cy="20" r="1.5" />
+            <path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h7.6a2 2 0 0 0 1.9-1.5L21 7H6" />
+          </svg>
+        </span>
+        <span>Dreamcart.pk</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#shop" class="nav-link">Shop</a>
+        <a href="#shop" class="nav-link" id="dealsNavLink">Deals</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="/admin" class="nav-link">Admin</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </span>
+          <label for="searchInput" class="sr-only">Search products</label>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search kurtis, skincare, gifts..."
+            autocomplete="off"
+          />
+          <button type="button" id="clearSearchBtn" class="search-clear" aria-label="Clear search">&times;</button>
+        </div>
+
+        <button type="button" class="account-btn" id="accountBtn" aria-label="Account and login">
+          <span id="accountBtnLabel">Login</span>
+        </button>
+
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Open shopping cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7Z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="cartCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Welcome Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <span class="hero-pill">Pakistan's Cute &amp; Curated Online Store</span>
+            <h1 class="hero-title">welcome to dreamcart.pk</h1>
+            <p class="hero-subtitle">hamari piyari si online shop mein khushamdeed!</p>
+            <p class="hero-desc">
+              Discover handpicked fashion, beauty essentials, jewelry, home decor, gifts, and everyday lifestyle favorites delivered straight to your doorstep.
+            </p>
+            <div class="hero-actions">
+              <a href="#shop" class="btn btn-primary">Shop Now</a>
+              <a href="#categories" class="btn btn-outline">Browse Categories</a>
+              <a
+                href="https://wa.me/923242512544?text=Assalam-o-Alaikum%20Dreamcart.pk!%20I%20would%20like%20to%20place%20an%20order."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5ZM12 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8Zm5.4-7.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.2s-.8 1-1 1.2c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5-.1-.2-.7-1.6-.9-2.2-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z" />
+                </svg>
+                <span>Order on WhatsApp</span>
+              </a>
+            </div>
+            <div class="hero-highlights">
+              <span>&#10003; Cash on Delivery</span>
+              <span>&#10003; Nationwide Shipping</span>
+              <span>&#10003; 7-Day Easy Returns</span>
+            </div>
+          </div>
+
+          <div class="hero-showcase" aria-label="Store highlights">
+            <div class="showcase-tile">
+              <strong>12 Categories</strong>
+              <span>Jewelry, watches, bags, perfumes, makeup, clothes &amp; more</span>
+            </div>
+            <div class="showcase-tile">
+              <strong>Rs. 650+</strong>
+              <span>Pocket-friendly everyday prices</span>
+            </div>
+            <div class="showcase-tile">
+              <strong>Fresh Deals</strong>
+              <span>Up to 25% off on seasonal picks</span>
+            </div>
+            <div class="showcase-tile">
+              <strong>Fast Dispatch</strong>
+              <span>24–48 hr dispatch across major cities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Shopping Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Explore Departments</span>
+            <h2 class="section-title">All Shopping Categories</h2>
+            <p class="section-subtitle">Click any category below to filter products instantly.</p>
+          </div>
+          <button type="button" class="btn btn-outline" id="showAllCategoriesBtn">View All Products</button>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Curated Picks</span>
+            <h2 class="section-title" id="catalogHeading">All Products</h2>
+            <p class="section-subtitle">Quality finds in PKR with instant add-to-cart.</p>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="filterPills"></div>
+
+          <div class="toolbar-controls">
+            <label class="pill-btn" style="display: inline-flex; align-items: center; gap: 6px;">
+              <input type="checkbox" id="dealsOnlyToggle" />
+              <span>Deals Only</span>
+            </label>
+            <span class="results-count" id="resultsCount">0 items</span>
+            <label for="sortSelect" class="sr-only">Sort products</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Why Shop With Us -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-card">
+            <h3>Cash on Delivery</h3>
+            <p>Pay comfortably in cash when your Dreamcart parcel arrives anywhere in Pakistan.</p>
+          </div>
+          <div class="trust-card">
+            <h3>Quality Checked</h3>
+            <p>Every item is inspected and carefully packed in signature pink protective wrapping.</p>
+          </div>
+          <div class="trust-card">
+            <h3>Easy 7-Day Returns</h3>
+            <p>Simple exchange or return support if an item isn't quite right for you.</p>
+          </div>
+          <div class="trust-card">
+            <h3>Direct WhatsApp Ordering</h3>
+            <p>
+              Quick orders, sizing help &amp; tracking directly on WhatsApp at
+              <a href="https://wa.me/923242512544?text=Assalam-o-Alaikum%20Dreamcart.pk!%20I%20need%20help%20with%20an%20order." target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 700;">+92 324 2512544</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-brand">Dreamcart.pk</h3>
+          <p class="footer-text">
+            hamari piyari si online shop mein khushamdeed! Bringing joyful, affordable fashion, beauty, home, and lifestyle essentials across Pakistan.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">All Categories</a></li>
+            <li><a href="#shop">Shop Products</a></li>
+            <li><button type="button" class="footer-link-btn" id="footerDealsBtn">Hot Deals</button></li>
+            <li><a href="/admin">Admin Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Popular Categories</h4>
+          <ul class="footer-links" id="footerCategoryLinks"></ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="footer-links">
+            <li>Email: support@dreamcart.pk</li>
+            <li>
+              WhatsApp:
+              <a href="https://wa.me/923242512544?text=Assalam-o-Alaikum%20Dreamcart.pk!%20I%20would%20like%20to%20order." target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 700;">+92 324 2512544</a>
+            </li>
+            <li>Hours: Mon–Sat, 10 AM – 8 PM</li>
+            <li>Delivery: All over Pakistan</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Dreamcart.pk. All rights reserved.</span>
+        <span>Made with love in soft baby pink.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header">
+      <h2 id="cartDrawerTitle">Your Shopping Cart</h2>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="cart-body" id="cartBody"></div>
+
+    <div class="cart-footer" id="cartFooter"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Product Gallery Modal -->
+  <div class="gallery-modal" id="galleryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle">
+    <div class="gallery-dialog">
+      <div class="gallery-dialog-header">
+        <h3 id="galleryModalTitle">Product Gallery</h3>
+        <button type="button" class="close-btn" id="closeGalleryBtn" aria-label="Close gallery">&times;</button>
+      </div>
+      <div class="gallery-dialog-stage" id="galleryModalStage"></div>
+      <div class="gallery-dialog-thumbs" id="galleryModalThumbs"></div>
+    </div>
+  </div>
+
+  <!-- Customer Auth & Orders Modal -->
+  <div class="gallery-modal" id="authModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="gallery-dialog auth-dialog">
+      <div class="gallery-dialog-header">
+        <h3 id="authModalTitle">My Dreamcart.pk Account</h3>
+        <button type="button" class="close-btn" id="closeAuthBtn" aria-label="Close account modal">&times;</button>
+      </div>
+      <div class="auth-body" id="authModalBody"></div>
+    </div>
+  </div>
+
+  <a
+    href="https://wa.me/923242512544?text=Assalam-o-Alaikum%20Dreamcart.pk!%20I%20would%20like%20to%20place%20an%20order."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Order directly on WhatsApp +92 324 2512544"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5ZM12 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8Zm5.4-7.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.2s-.8 1-1 1.2c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5-.1-.2-.7-1.6-.9-2.2-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z" />
+    </svg>
+    <span>WhatsApp Order</span>
+  </a>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "dreamcart_pk_cart_v1";
+      const WHATSAPP_NUMBER = "923242512544";
+      const FREE_DELIVERY_THRESHOLD = 3500;
+      const DELIVERY_FEE = 200;
+
+      const WHATSAPP_ICON_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5ZM12 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8Zm5.4-7.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.2s-.8 1-1 1.2c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5-.1-.2-.7-1.6-.9-2.2-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>';
+
+      let CATEGORIES = [
+        { id: "all", name: "All Categories", icon: "✨" },
+        { id: "bags", name: "Bags", icon: "👜" },
+        { id: "jewelry", name: "Jewelry", icon: "💍" },
+        { id: "watches", name: "Watches", icon: "⌚" },
+        { id: "perfumes", name: "Perfumes", icon: "🌸" },
+        { id: "makeup", name: "Makeup", icon: "💄" },
+        { id: "clothes", name: "Clothes", icon: "👗" },
+        { id: "shoes", name: "Shoes", icon: "👠" },
+        { id: "accessories", name: "Accessories", icon: "🎀" },
+        { id: "home", name: "Home & Decor", icon: "🕯️" },
+        { id: "electronics", name: "Electronics & Gadgets", icon: "🎧" },
+        { id: "gifts", name: "Gifts & Stationery", icon: "🎁" },
+        { id: "kids", name: "Kids & Lifestyle", icon: "🧸" }
+      ];
+
+      let PRODUCTS = [
+        {
+          id: "black-studded-chain-handbag",
+          title: "Black Studded Chain Shoulder Bag",
+          category: "bags",
+          price: 2950,
+          oldPrice: 3500,
+          badge: "Featured",
+          description: "Chic black studded crescent shoulder bag with silver chain strap and zip closure.",
+          images: [
+            { src: "bag1.jpeg", label: "Angle 1", alt: "Black Studded Chain Shoulder Bag front view" },
+            { src: "bag2.jpeg", label: "Angle 2", alt: "Dreamcart.pk handbag and collection showcase" }
+          ],
+          art: "bag"
+        },
+        {
+          id: "quilted-mini-tote",
+          title: "Quilted Blush Crossbody Bag",
+          category: "bags",
+          price: 2750,
+          oldPrice: null,
+          badge: "Best Seller",
+          description: "Structured mini tote with adjustable strap and zip pocket.",
+          art: "bag"
+        },
+        {
+          id: "pastel-floral-kurti",
+          title: "Blush Rose Embroidered Kurti",
+          category: "clothes",
+          price: 2650,
+          oldPrice: 3200,
+          badge: "Sale",
+          description: "Breathable cotton lawn kurti with delicate floral embroidery for everyday elegance.",
+          art: "dress"
+        },
+        {
+          id: "chiffon-scarf-set",
+          title: "Soft Pearl Chiffon Dupatta",
+          category: "clothes",
+          price: 1250,
+          oldPrice: null,
+          badge: "New",
+          description: "Lightweight pastel pink chiffon scarf with neat stitched edges.",
+          art: "scarf"
+        },
+        {
+          id: "pearl-drop-earrings",
+          title: "Rose Gold Pearl Drop Earrings",
+          category: "jewelry",
+          price: 1150,
+          oldPrice: 1450,
+          badge: "Sale",
+          description: "Tarnish-resistant rose gold hoops finished with luminous faux pearls.",
+          art: "earrings"
+        },
+        {
+          id: "rose-glow-serum",
+          title: "Rosehip & Niacinamide Glow Serum",
+          category: "makeup",
+          price: 1850,
+          oldPrice: 2200,
+          badge: "Best Seller",
+          description: "Hydrating 30ml daily serum for soft, dewy, radiant skin.",
+          art: "serum"
+        },
+        {
+          id: "velvet-lip-tint",
+          title: "Petal Velvet Lip & Cheek Tint",
+          category: "makeup",
+          price: 890,
+          oldPrice: null,
+          badge: "New",
+          description: "Long-wear rose berry tint that blends smoothly for a natural flush.",
+          art: "lipstick"
+        },
+        {
+          id: "vanilla-rose-candle",
+          title: "Vanilla & Rose Soy Candle",
+          category: "home",
+          price: 1450,
+          oldPrice: 1750,
+          badge: "Sale",
+          description: "Hand-poured 200g scented soy wax jar candle for cozy rooms.",
+          art: "candle"
+        },
+        {
+          id: "fairy-curtain-lights",
+          title: "Warm Glow Fairy Lights (3m)",
+          category: "home",
+          price: 950,
+          oldPrice: null,
+          badge: null,
+          description: "USB-powered soft warm LED string lights for bedrooms and vanity corners.",
+          art: "lights"
+        },
+        {
+          id: "pastel-earbuds",
+          title: "Pastel Pods Wireless Earbuds",
+          category: "electronics",
+          price: 3490,
+          oldPrice: 4100,
+          badge: "Best Seller",
+          description: "Compact Bluetooth 5.3 earbuds with charging case and clear call mic.",
+          art: "earbuds"
+        },
+        {
+          id: "rose-smartwatch",
+          title: "Blush Fit Smart Watch",
+          category: "watches",
+          price: 4450,
+          oldPrice: 5200,
+          badge: "Sale",
+          description: "Step counter, notifications, and soft silicone strap in rose pink.",
+          art: "watch"
+        },
+        {
+          id: "dream-gift-hamper",
+          title: "Dreamcart Pink Gift Box",
+          category: "gifts",
+          price: 2490,
+          oldPrice: null,
+          badge: "Best Seller",
+          description: "Curated hamper with scented candle, silk scrunchie, and greeting card.",
+          art: "gift"
+        },
+        {
+          id: "floral-planner-set",
+          title: "A5 Aesthetic Planner & Pen Set",
+          category: "gifts",
+          price: 1100,
+          oldPrice: 1350,
+          badge: "New",
+          description: "Hardcover daily organizer notebook with gold foil cover and gel pens.",
+          art: "notebook"
+        },
+        {
+          id: "plush-bunny-toy",
+          title: "Cuddly Blush Plush Bunny",
+          category: "kids",
+          price: 1390,
+          oldPrice: null,
+          badge: "New",
+          description: "Ultra-soft hypoallergenic plush companion for kids and nurseries.",
+          art: "bunny"
+        },
+        {
+          id: "kids-hairclip-pack",
+          title: "Pastel Bow Hair Clips (8 Pack)",
+          category: "accessories",
+          price: 650,
+          oldPrice: 800,
+          badge: "Sale",
+          description: "Gentle fabric-wrapped clips in assorted baby pink and cream shades.",
+          art: "bows"
+        },
+        {
+          id: "insulated-tumbler",
+          title: "Rose Insulated Tumbler with Straw",
+          category: "kids",
+          price: 1950,
+          oldPrice: 2300,
+          badge: "Best Seller",
+          description: "Double-wall stainless steel 900ml tumbler keeps drinks cold for hours.",
+          art: "tumbler"
+        }
+      ];
+
+      const state = {
+        activeCategory: "all",
+        searchQuery: "",
+        sortBy: "featured",
+        dealsOnly: false,
+        cart: loadCart(),
+        selectedImageIndex: {},
+        galleryProductId: null,
+        user: null,
+        authTab: "login",
+        myOrders: [],
+        checkoutStep: "cart", // "cart" | "checkout" | "confirmed"
+        lastOrder: null
+      };
+
+      const els = {
+        menuToggle: document.getElementById("menuToggle"),
+        mainNav: document.getElementById("mainNav"),
+        dealsNavLink: document.getElementById("dealsNavLink"),
+        footerDealsBtn: document.getElementById("footerDealsBtn"),
+        searchInput: document.getElementById("searchInput"),
+        clearSearchBtn: document.getElementById("clearSearchBtn"),
+        categoriesGrid: document.getElementById("categoriesGrid"),
+        showAllCategoriesBtn: document.getElementById("showAllCategoriesBtn"),
+        filterPills: document.getElementById("filterPills"),
+        dealsOnlyToggle: document.getElementById("dealsOnlyToggle"),
+        sortSelect: document.getElementById("sortSelect"),
+        resultsCount: document.getElementById("resultsCount"),
+        catalogHeading: document.getElementById("catalogHeading"),
+        productsGrid: document.getElementById("productsGrid"),
+        footerCategoryLinks: document.getElementById("footerCategoryLinks"),
+        openCartBtn: document.getElementById("openCartBtn"),
+        closeCartBtn: document.getElementById("closeCartBtn"),
+        cartBackdrop: document.getElementById("cartBackdrop"),
+        cartDrawer: document.getElementById("cartDrawer"),
+        cartDrawerTitle: document.getElementById("cartDrawerTitle"),
+        cartBody: document.getElementById("cartBody"),
+        cartFooter: document.getElementById("cartFooter"),
+        cartCountBadge: document.getElementById("cartCountBadge"),
+        toast: document.getElementById("toast"),
+        galleryModal: document.getElementById("galleryModal"),
+        galleryModalTitle: document.getElementById("galleryModalTitle"),
+        galleryModalStage: document.getElementById("galleryModalStage"),
+        galleryModalThumbs: document.getElementById("galleryModalThumbs"),
+        closeGalleryBtn: document.getElementById("closeGalleryBtn"),
+        accountBtn: document.getElementById("accountBtn"),
+        accountBtnLabel: document.getElementById("accountBtnLabel"),
+        authModal: document.getElementById("authModal"),
+        authModalTitle: document.getElementById("authModalTitle"),
+        authModalBody: document.getElementById("authModalBody"),
+        closeAuthBtn: document.getElementById("closeAuthBtn")
+      };
+
+      let toastTimer = null;
+
+      function loadCart() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (err) {
+          return [];
+        }
+      }
+
+      function saveCart() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.cart));
+        } catch (err) {
+          // Ignore storage restrictions
+        }
+      }
+
+      function formatPKR(amount) {
+        return "Rs. " + Number(amount).toLocaleString("en-PK");
+      }
+
+      function buildWhatsAppUrl(message) {
+        return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      }
+
+      function buildProductWhatsAppUrl(product) {
+        const msg = [
+          "Assalam-o-Alaikum Dreamcart.pk! I want to order:",
+          `- Product: ${product.title}`,
+          `- Category: ${getCategoryName(product.category)}`,
+          `- Price: ${formatPKR(product.price)}`
+        ].join("\n");
+        return buildWhatsAppUrl(msg);
+      }
+
+      function buildCartWhatsAppUrl(detailed, subtotal, delivery, total, orderInfo) {
+        const lines = ["Assalam-o-Alaikum Dreamcart.pk! Here is my order:"];
+        if (orderInfo && orderInfo.orderId) {
+          lines.push(`Order ID: #${orderInfo.orderId}`);
+        }
+        lines.push("", "Items:");
+        detailed.forEach((item) => {
+          lines.push(`- ${item.qty}x ${item.title} (${formatPKR(item.price * item.qty)})`);
+        });
+        lines.push(
+          "",
+          `Subtotal: ${formatPKR(subtotal)}`,
+          `Delivery: ${delivery === 0 ? "Free" : formatPKR(delivery)}`,
+          `Total Payable: ${formatPKR(total)}`
+        );
+        if (orderInfo) {
+          lines.push(
+            "",
+            `Name: ${orderInfo.name}`,
+            `Phone: ${orderInfo.phone}`,
+            `City: ${orderInfo.city}`,
+            `Address: ${orderInfo.address}`
+          );
+        }
+        return buildWhatsAppUrl(lines.join("\n"));
+      }
+
+      function getCategoryName(categoryId) {
+        const found = CATEGORIES.find((c) => c.id === categoryId);
+        return found ? found.name : categoryId;
+      }
+
+      function getProductArtSVG(art) {
+        const icons = {
+          dress: '<svg viewBox="0 0 64 64" fill="none"><path d="M22 10h20l4 10-6 4 6 28H18l6-28-6-4 4-10Z" fill="#f79bc4" stroke="#d63384" stroke-width="2.5" stroke-linejoin="round"/><path d="M26 10c2 5 10 5 12 0" stroke="#d63384" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="34" r="3" fill="#fff"/></svg>',
+          scarf: '<svg viewBox="0 0 64 64" fill="none"><rect x="16" y="14" width="32" height="16" rx="8" fill="#f9b4d3" stroke="#d63384" stroke-width="2.5"/><path d="M22 28v22l6-4 4 4V28" fill="#f79bc4" stroke="#d63384" stroke-width="2.5" stroke-linejoin="round"/><path d="M36 28v18l6-4V28" fill="#ffd6e7" stroke="#d63384" stroke-width="2.5" stroke-linejoin="round"/></svg>',
+          serum: '<svg viewBox="0 0 64 64" fill="none"><rect x="26" y="10" width="12" height="9" rx="3" fill="#d63384"/><rect x="21" y="22" width="22" height="30" rx="7" fill="#f9b4d3" stroke="#d63384" stroke-width="2.5"/><path d="M27 36h10M32 31v10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>',
+          lipstick: '<svg viewBox="0 0 64 64" fill="none"><path d="M26 24V13l12-4v15" fill="#e23b8b" stroke="#b4236b" stroke-width="2.2" stroke-linejoin="round"/><rect x="23" y="24" width="18" height="11" rx="2" fill="#ffd6e7" stroke="#d63384" stroke-width="2.2"/><rect x="22" y="35" width="20" height="19" rx="4" fill="#d63384"/></svg>',
+          earrings: '<svg viewBox="0 0 64 64" fill="none"><circle cx="22" cy="24" r="7" stroke="#d63384" stroke-width="2.5"/><circle cx="22" cy="39" r="6" fill="#fff" stroke="#d63384" stroke-width="2.5"/><circle cx="42" cy="24" r="7" stroke="#d63384" stroke-width="2.5"/><circle cx="42" cy="39" r="6" fill="#fff" stroke="#d63384" stroke-width="2.5"/></svg>',
+          bag: '<svg viewBox="0 0 64 64" fill="none"><path d="M23 24v-4a9 9 0 0 1 18 0v4" stroke="#d63384" stroke-width="2.8" stroke-linecap="round"/><rect x="14" y="24" width="36" height="27" rx="7" fill="#f9b4d3" stroke="#d63384" stroke-width="2.5"/><path d="M14 34h36" stroke="#d63384" stroke-width="2"/><circle cx="32" cy="34" r="3" fill="#fff" stroke="#d63384" stroke-width="2"/></svg>',
+          candle: '<svg viewBox="0 0 64 64" fill="none"><path d="M32 10c4 5 5 9 0 12-5-3-4-7 0-12Z" fill="#ff9f43" stroke="#d63384" stroke-width="1.8"/><rect x="18" y="25" width="28" height="27" rx="5" fill="#ffd6e7" stroke="#d63384" stroke-width="2.5"/><path d="M18 33c6 3 22 3 28 0" stroke="#d63384" stroke-width="2"/></svg>',
+          lights: '<svg viewBox="0 0 64 64" fill="none"><path d="M10 18c14 10 30 10 44 0" stroke="#d63384" stroke-width="2.5" stroke-linecap="round"/><circle cx="18" cy="28" r="4" fill="#ffe082" stroke="#d63384" stroke-width="2"/><circle cx="32" cy="34" r="4" fill="#ffe082" stroke="#d63384" stroke-width="2"/><circle cx="46" cy="28" r="4" fill="#ffe082" stroke="#d63384" stroke-width="2"/></svg>',
+          earbuds: '<svg viewBox="0 0 64 64" fill="none"><rect x="14" y="16" width="36" height="32" rx="14" fill="#ffd6e7" stroke="#d63384" stroke-width="2.5"/><path d="M14 30h36" stroke="#d63384" stroke-width="2.2"/><rect x="26" y="27" width="12" height="5" rx="2.5" fill="#d63384"/></svg>',
+          watch: '<svg viewBox="0 0 64 64" fill="none"><rect x="25" y="8" width="14" height="12" rx="3" fill="#f79bc4" stroke="#d63384" stroke-width="2.2"/><rect x="25" y="44" width="14" height="12" rx="3" fill="#f79bc4" stroke="#d63384" stroke-width="2.2"/><rect x="18" y="18" width="28" height="28" rx="8" fill="#fff" stroke="#d63384" stroke-width="2.8"/><path d="M32 25v8l5 3" stroke="#d63384" stroke-width="2.5" stroke-linecap="round"/></svg>',
+          gift: '<svg viewBox="0 0 64 64" fill="none"><rect x="14" y="26" width="36" height="26" rx="4" fill="#f9b4d3" stroke="#d63384" stroke-width="2.5"/><rect x="12" y="20" width="40" height="8" rx="3" fill="#ffd6e7" stroke="#d63384" stroke-width="2.5"/><path d="M32 20v32" stroke="#d63384" stroke-width="3"/><path d="M32 20c-6-8-13-4-9 0M32 20c6-8 13-4 9 0" stroke="#d63384" stroke-width="2.5" stroke-linecap="round"/></svg>',
+          notebook: '<svg viewBox="0 0 64 64" fill="none"><rect x="17" y="11" width="30" height="42" rx="5" fill="#f9b4d3" stroke="#d63384" stroke-width="2.5"/><path d="M24 11v42" stroke="#d63384" stroke-width="2.2"/><rect x="29" y="22" width="12" height="7" rx="2" fill="#fff"/></svg>',
+          bunny: '<svg viewBox="0 0 64 64" fill="none"><ellipse cx="25" cy="18" rx="4" ry="10" fill="#ffd6e7" stroke="#d63384" stroke-width="2.2"/><ellipse cx="39" cy="18" rx="4" ry="10" fill="#ffd6e7" stroke="#d63384" stroke-width="2.2"/><circle cx="32" cy="37" r="14" fill="#ffd6e7" stroke="#d63384" stroke-width="2.5"/><circle cx="27" cy="35" r="2" fill="#d63384"/><circle cx="37" cy="35" r="2" fill="#d63384"/><path d="M30 40c1.5 1.5 2.5 1.5 4 0" stroke="#d63384" stroke-width="2" stroke-linecap="round"/></svg>',
+          bows: '<svg viewBox="0 0 64 64" fill="none"><path d="M32 32 15 21v22l17-11Zm0 0 17-11v22L32 32Z" fill="#f79bc4" stroke="#d63384" stroke-width="2.5" stroke-linejoin="round"/><circle cx="32" cy="32" r="4.5" fill="#d63384"/></svg>',
+          tumbler: '<svg viewBox="0 0 64 64" fill="none"><path d="M32 9v10" stroke="#d63384" stroke-width="3" stroke-linecap="round"/><rect x="20" y="19" width="24" height="6" rx="3" fill="#ffd6e7" stroke="#d63384" stroke-width="2.2"/><path d="M22 25h20l-2.5 28h-15L22 25Z" fill="#f9b4d3" stroke="#d63384" stroke-width="2.5" stroke-linejoin="round"/></svg>',
+          mug: '<svg viewBox="0 0 64 64" fill="none"><path d="M43 26h5a5 5 0 0 1 0 10h-5" stroke="#d63384" stroke-width="2.5"/><path d="M17 22h26v21a7 7 0 0 1-7 7H24a7 7 0 0 1-7-7V22Z" fill="#ffd6e7" stroke="#d63384" stroke-width="2.5"/><path d="M26 32c0-2 3-3 4-1 1-2 4-1 4 1 0 3-4 6-4 6s-4-3-4-6Z" fill="#d63384"/></svg>'
+        };
+        return icons[art] || icons.gift;
+      }
+
+      function showToast(message) {
+        els.toast.textContent = message;
+        els.toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          els.toast.classList.remove("show");
+        }, 2200);
+      }
+
+      function getFilteredProducts() {
+        const query = state.searchQuery.trim().toLowerCase();
+        let list = PRODUCTS.filter((product) => {
+          const matchesCategory = state.activeCategory === "all" || product.category === state.activeCategory;
+          const matchesDeals = !state.dealsOnly || Boolean(product.oldPrice);
+          const matchesSearch =
+            !query ||
+            product.title.toLowerCase().includes(query) ||
+            product.description.toLowerCase().includes(query) ||
+            getCategoryName(product.category).toLowerCase().includes(query);
+          return matchesCategory && matchesDeals && matchesSearch;
+        });
+
+        if (state.sortBy === "price-asc") {
+          list = [...list].sort((a, b) => a.price - b.price);
+        } else if (state.sortBy === "price-desc") {
+          list = [...list].sort((a, b) => b.price - a.price);
+        }
+
+        return list;
+      }
+
+      function renderCategories() {
+        els.categoriesGrid.innerHTML = CATEGORIES.filter((cat) => cat.id !== "all").map((cat) => {
+          const count = PRODUCTS.filter((p) => p.category === cat.id).length;
+          const isActive = state.activeCategory === cat.id;
+          return `
+            <button
+              type="button"
+              class="category-card ${isActive ? "active" : ""}"
+              data-category="${cat.id}"
+              aria-pressed="${isActive}"
+            >
+              <span class="category-icon" aria-hidden="true">${cat.icon}</span>
+              <span class="category-name">${cat.name}</span>
+              <span class="category-count">${count} ${count === 1 ? "item" : "items"}</span>
+            </button>
+          `;
+        }).join("");
+
+        els.filterPills.innerHTML = CATEGORIES.map((cat) => {
+          const isActive = state.activeCategory === cat.id;
+          return `
+            <button
+              type="button"
+              class="pill-btn ${isActive ? "active" : ""}"
+              data-category="${cat.id}"
+            >
+              ${cat.id === "all" ? "All" : cat.name}
+            </button>
+          `;
+        }).join("");
+
+        els.footerCategoryLinks.innerHTML = CATEGORIES.filter((c) => c.id !== "all")
+          .slice(0, 5)
+          .map(
+            (cat) => `
+            <li>
+              <button type="button" class="footer-link-btn" data-footer-category="${cat.id}">
+                ${cat.name}
+              </button>
+            </li>
+          `
+          )
+          .join("");
+      }
+
+      function renderProducts() {
+        const items = getFilteredProducts();
+        const activeCatName = getCategoryName(state.activeCategory);
+        els.catalogHeading.textContent = state.dealsOnly
+          ? `${activeCatName === "All Categories" ? "Hot Deals" : activeCatName + " Deals"}`
+          : activeCatName === "All Categories"
+          ? "All Products"
+          : activeCatName;
+
+        els.resultsCount.textContent = `${items.length} ${items.length === 1 ? "item" : "items"}`;
+
+        if (items.length === 0) {
+          els.productsGrid.innerHTML = `
+            <div class="empty-state" style="grid-column: 1 / -1;">
+              <h3>No matching products found</h3>
+              <p>Try clearing your search filter or switching back to all categories.</p>
+              <button type="button" class="btn btn-primary" id="resetFiltersBtn">Reset Filters</button>
+            </div>
+          `;
+          const resetBtn = document.getElementById("resetFiltersBtn");
+          if (resetBtn) {
+            resetBtn.addEventListener("click", resetFilters);
+          }
+          return;
+        }
+
+        els.productsGrid.innerHTML = items
+          .map((product) => {
+            const badgeClass = product.badge === "Sale" ? "sale" : product.badge === "New" ? "new" : "";
+            const inCart = state.cart.find((item) => item.id === product.id);
+            const hasPhotos = Array.isArray(product.images) && product.images.length > 0;
+            const activeImgIdx = hasPhotos
+              ? (state.selectedImageIndex[product.id] || 0) % product.images.length
+              : 0;
+            const activeImg = hasPhotos ? product.images[activeImgIdx] : null;
+
+            const mediaMarkup = hasPhotos
+              ? `
+                <div class="product-media has-photo">
+                  ${product.badge ? `<span class="product-badge ${badgeClass}">${product.badge}</span>` : ""}
+                  <img
+                    src="${activeImg.src}"
+                    alt="${activeImg.alt}"
+                    class="product-photo"
+                    data-open-gallery="${product.id}"
+                  />
+                  ${
+                    product.images.length > 1
+                      ? `
+                        <button type="button" class="gallery-nav-btn prev" data-img-step="${product.id}" data-step="-1" aria-label="Previous angle">&lsaquo;</button>
+                        <button type="button" class="gallery-nav-btn next" data-img-step="${product.id}" data-step="1" aria-label="Next angle">&rsaquo;</button>
+                        <span class="gallery-counter">${activeImgIdx + 1} / ${product.images.length}</span>
+                      `
+                      : ""
+                  }
+                </div>
+                ${
+                  product.images.length > 1
+                    ? `
+                      <div class="product-thumbs">
+                        ${product.images
+                          .map(
+                            (img, idx) => `
+                          <button
+                            type="button"
+                            class="thumb-btn ${idx === activeImgIdx ? "active" : ""}"
+                            data-img-select="${product.id}"
+                            data-img-index="${idx}"
+                          >
+                            <img src="${img.src}" alt="${img.label}" />
+                            <span>${img.label}</span>
+                          </button>
+                        `
+                          )
+                          .join("")}
+                        <button type="button" class="thumb-zoom-btn" data-open-gallery="${product.id}">Gallery</button>
+                      </div>
+                    `
+                    : ""
+                }
+              `
+              : `
+                <div class="product-media">
+                  ${product.badge ? `<span class="product-badge ${badgeClass}">${product.badge}</span>` : ""}
+                  ${getProductArtSVG(product.art)}
+                </div>
+              `;
+
+            return `
+              <article class="product-card">
+                ${mediaMarkup}
+                <div class="product-body">
+                  <span class="product-category">${getCategoryName(product.category)}</span>
+                  <h3 class="product-title">${product.title}</h3>
+                  <p class="product-desc">${product.description}</p>
+                  <div class="product-footer">
+                    <div class="product-price-row">
+                      <div class="price-group">
+                        <span class="price-current">${formatPKR(product.price)}</span>
+                        ${product.oldPrice ? `<span class="price-old">${formatPKR(product.oldPrice)}</span>` : ""}
+                      </div>
+                      <button
+                        type="button"
+                        class="add-cart-btn"
+                        data-add-id="${product.id}"
+                      >
+                        ${inCart ? `Add More (${inCart.qty})` : "Add to Cart"}
+                      </button>
+                    </div>
+                    <a
+                      href="${buildProductWhatsAppUrl(product)}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="whatsapp-order-btn"
+                    >
+                      ${WHATSAPP_ICON_SVG}
+                      <span>Order on WhatsApp</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+      }
+
+      function resetFilters() {
+        state.activeCategory = "all";
+        state.searchQuery = "";
+        state.dealsOnly = false;
+        state.sortBy = "featured";
+        els.searchInput.value = "";
+        els.clearSearchBtn.classList.remove("visible");
+        els.dealsOnlyToggle.checked = false;
+        els.sortSelect.value = "featured";
+        renderCategories();
+        renderProducts();
+      }
+
+      function selectCategory(categoryId, shouldScroll) {
+        state.activeCategory = categoryId;
+        renderCategories();
+        renderProducts();
+        if (shouldScroll) {
+          document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+        }
+      }
+
+      function addToCart(productId, btnElement) {
+        const existing = state.cart.find((item) => item.id === productId);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          state.cart.push({ id: productId, qty: 1 });
+        }
+        state.checkoutStep = "cart";
+        saveCart();
+        updateCartBadge();
+        renderProducts();
+        renderCartDrawer();
+
+        const product = PRODUCTS.find((p) => p.id === productId);
+        showToast(`${product ? product.title : "Item"} added to cart`);
+
+        if (btnElement) {
+          btnElement.classList.add("added");
+          setTimeout(() => btnElement.classList.remove("added"), 650);
+        }
+      }
+
+      function changeCartQty(productId, delta) {
+        const index = state.cart.findIndex((item) => item.id === productId);
+        if (index === -1) return;
+        state.cart[index].qty += delta;
+        if (state.cart[index].qty <= 0) {
+          state.cart.splice(index, 1);
+        }
+        saveCart();
+        updateCartBadge();
+        renderProducts();
+        renderCartDrawer();
+      }
+
+      function removeCartItem(productId) {
+        state.cart = state.cart.filter((item) => item.id !== productId);
+        saveCart();
+        updateCartBadge();
+        renderProducts();
+        renderCartDrawer();
+      }
+
+      function clearCart() {
+        state.cart = [];
+        saveCart();
+        updateCartBadge();
+        renderProducts();
+        renderCartDrawer();
+      }
+
+      function getCartTotals() {
+        const detailed = state.cart
+          .map((entry) => {
+            const product = PRODUCTS.find((p) => p.id === entry.id);
+            return product ? { ...product, qty: entry.qty } : null;
+          })
+          .filter(Boolean);
+
+        const subtotal = detailed.reduce((sum, item) => sum + item.price * item.qty, 0);
+        const delivery = subtotal === 0 || subtotal >= FREE_DELIVERY_THRESHOLD ? 0 : DELIVERY_FEE;
+        const total = subtotal + delivery;
+        const count = detailed.reduce((sum, item) => sum + item.qty, 0);
+
+        return { detailed, subtotal, delivery, total, count };
+      }
+
+      function updateCartBadge() {
+        const { count } = getCartTotals();
+        els.cartCountBadge.textContent = String(count);
+      }
+
+      function renderCartDrawer() {
+        const { detailed, subtotal, delivery, total } = getCartTotals();
+
+        if (state.checkoutStep === "confirmed" && state.lastOrder) {
+          els.cartDrawerTitle.textContent = "Order Confirmed";
+          els.cartBody.innerHTML = `
+            <div class="order-confirmation">
+              <h3>Shukriya, ${escapeHtml(state.lastOrder.name)}!</h3>
+              <p>Your Dreamcart.pk order <strong>#${state.lastOrder.orderId}</strong> has been placed.</p>
+              <p><strong>Payment:</strong> Cash on Delivery (${formatPKR(state.lastOrder.total)})</p>
+              <p><strong>Delivery to:</strong> ${escapeHtml(state.lastOrder.city)}</p>
+              <div style="display: grid; gap: 10px; margin-top: 14px;">
+                <a
+                  href="${state.lastOrder.whatsappUrl}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp"
+                >
+                  ${WHATSAPP_ICON_SVG}
+                  <span>Send Order on WhatsApp</span>
+                </a>
+                <button type="button" class="btn btn-primary" id="continueShoppingBtn">Continue Shopping</button>
+              </div>
+            </div>
+          `;
+          els.cartFooter.innerHTML = "";
+          const contBtn = document.getElementById("continueShoppingBtn");
+          if (contBtn) {
+            contBtn.addEventListener("click", () => {
+              state.checkoutStep = "cart";
+              closeCart();
+            });
+          }
+          return;
+        }
+
+        if (detailed.length === 0) {
+          els.cartDrawerTitle.textContent = "Your Shopping Cart";
+          els.cartBody.innerHTML = `
+            <div class="cart-empty">
+              <p>Your shopping cart is currently empty.</p>
+              <button type="button" class="btn btn-primary" id="browseFromCartBtn">Start Shopping</button>
+            </div>
+          `;
+          els.cartFooter.innerHTML = "";
+          const browseBtn = document.getElementById("browseFromCartBtn");
+          if (browseBtn) {
+            browseBtn.addEventListener("click", () => {
+              closeCart();
+              document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+            });
+          }
+          return;
+        }
+
+        if (state.checkoutStep === "checkout") {
+          const u = state.user || {};
+          els.cartDrawerTitle.textContent = "Cash on Delivery Checkout";
+          els.cartBody.innerHTML = `
+            <form class="checkout-form" id="checkoutForm">
+              <div class="form-field">
+                <label for="custName">Full Name</label>
+                <input id="custName" name="name" type="text" required value="${escapeHtml(u.name || "")}" placeholder="e.g., Ayesha Khan" />
+              </div>
+              <div class="form-field">
+                <label for="custPhone">Phone Number</label>
+                <input id="custPhone" name="phone" type="tel" required value="${escapeHtml(u.phone || "")}" placeholder="03XX-XXXXXXX" />
+              </div>
+              <div class="form-field">
+                <label for="custCity">City</label>
+                <input id="custCity" name="city" type="text" required value="${escapeHtml(u.city || "")}" placeholder="Lahore, Karachi, Islamabad..." />
+              </div>
+              <div class="form-field">
+                <label for="custAddress">Complete Address</label>
+                <textarea id="custAddress" name="address" rows="3" required placeholder="House #, Street, Area">${escapeHtml(u.address || "")}</textarea>
+              </div>
+              <div class="form-field">
+                <label>Payment Option</label>
+                <label class="cod-box">
+                  <input type="radio" name="paymentMethod" value="Cash on Delivery" checked />
+                  <span>Cash on Delivery (Pay at doorstep)</span>
+                </label>
+              </div>
+              <div id="checkoutError" class="form-error hidden"></div>
+              <button type="submit" class="btn btn-primary" id="submitOrderBtn">Place COD Order (${formatPKR(total)})</button>
+              <button type="button" class="btn btn-outline" id="backToCartBtn">Back to Cart</button>
+            </form>
+          `;
+          els.cartFooter.innerHTML = `
+            <div class="summary-rows">
+              <div class="summary-row"><span>Items Subtotal</span><span>${formatPKR(subtotal)}</span></div>
+              <div class="summary-row"><span>Delivery</span><span>${delivery === 0 ? "Free" : formatPKR(delivery)}</span></div>
+              <div class="summary-row total"><span>Total Payable (COD)</span><span>${formatPKR(total)}</span></div>
+            </div>
+          `;
+          document.getElementById("backToCartBtn").addEventListener("click", () => {
+            state.checkoutStep = "cart";
+            renderCartDrawer();
+          });
+          document.getElementById("checkoutForm").addEventListener("submit", handleCheckoutSubmit);
+          return;
+        }
+
+        els.cartDrawerTitle.textContent = "Your Shopping Cart";
+        els.cartBody.innerHTML = `
+          <div class="cart-items">
+            ${detailed
+              .map(
+                (item) => `
+              <div class="cart-item">
+                <div class="cart-item-thumb">${item.images && item.images.length ? `<img src="${item.images[0].src}" alt="${item.title}" />` : getProductArtSVG(item.art)}</div>
+                <div class="cart-item-info">
+                  <h4>${item.title}</h4>
+                  <span class="cart-item-price">${formatPKR(item.price)}</span>
+                </div>
+                <div class="cart-item-controls">
+                  <div class="qty-stepper">
+                    <button type="button" class="qty-btn" data-qty-id="${item.id}" data-delta="-1" aria-label="Decrease quantity">&minus;</button>
+                    <span class="qty-value">${item.qty}</span>
+                    <button type="button" class="qty-btn" data-qty-id="${item.id}" data-delta="1" aria-label="Increase quantity">+</button>
+                  </div>
+                  <button type="button" class="remove-btn" data-remove-id="${item.id}">Remove</button>
+                </div>
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        `;
+
+        const freeShippingNote =
+          subtotal < FREE_DELIVERY_THRESHOLD
+            ? `<div class="summary-row"><span>Add ${formatPKR(FREE_DELIVERY_THRESHOLD - subtotal)} more for Free Delivery</span><span></span></div>`
+            : "";
+
+        const cartWhatsAppUrl = buildCartWhatsAppUrl(detailed, subtotal, delivery, total, null);
+
+        els.cartFooter.innerHTML = `
+          <div class="summary-rows">
+            ${freeShippingNote}
+            <div class="summary-row"><span>Subtotal</span><span>${formatPKR(subtotal)}</span></div>
+            <div class="summary-row"><span>Delivery</span><span>${delivery === 0 ? "Free" : formatPKR(delivery)}</span></div>
+            <div class="summary-row total"><span>Total</span><span>${formatPKR(total)}</span></div>
+          </div>
+          <div class="cart-footer-actions">
+            <button type="button" class="btn btn-outline" id="clearCartBtn">Clear</button>
+            <button type="button" class="btn btn-primary" id="proceedCheckoutBtn">Proceed to Checkout</button>
+            <a
+              href="${cartWhatsAppUrl}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp cart-whatsapp-action"
+              id="orderCartWhatsappBtn"
+            >
+              ${WHATSAPP_ICON_SVG}
+              <span>Order Cart on WhatsApp</span>
+            </a>
+          </div>
+        `;
+
+        document.getElementById("clearCartBtn").addEventListener("click", clearCart);
+        document.getElementById("proceedCheckoutBtn").addEventListener("click", () => {
+          state.checkoutStep = "checkout";
+          renderCartDrawer();
+        });
+      }
+
+      async function handleCheckoutSubmit(event) {
+        event.preventDefault();
+        const formData = new FormData(event.target);
+        const { detailed, subtotal, delivery, total } = getCartTotals();
+        const customerPayload = {
+          name: String(formData.get("name") || "").trim(),
+          phone: String(formData.get("phone") || "").trim(),
+          city: String(formData.get("city") || "").trim(),
+          address: String(formData.get("address") || "").trim(),
+          paymentMethod: String(formData.get("paymentMethod") || "Cash on Delivery").trim()
+        };
+
+        const submitBtn = document.getElementById("submitOrderBtn");
+        const errorBox = document.getElementById("checkoutError");
+        if (errorBox) errorBox.classList.add("hidden");
+        if (submitBtn) submitBtn.disabled = true;
+
+        try {
+          let orderCode = "DC" + Math.floor(100000 + Math.random() * 900000);
+          let finalTotal = total;
+
+          if (window.location.protocol !== "file:") {
+            const res = await fetch("/api/orders", {
+              method: "POST",
+              credentials: "same-origin",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                ...customerPayload,
+                items: detailed.map((item) => ({ productId: item.id, qty: item.qty }))
+              })
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok) {
+              throw new Error(data.error || "Could not place order.");
+            }
+            orderCode = data.order.orderCode;
+            finalTotal = data.order.total;
+          }
+
+          const orderInfo = {
+            orderId: orderCode,
+            ...customerPayload,
+            total: finalTotal
+          };
+          orderInfo.whatsappUrl = buildCartWhatsAppUrl(detailed, subtotal, delivery, finalTotal, orderInfo);
+          state.lastOrder = orderInfo;
+          state.cart = [];
+          state.checkoutStep = "confirmed";
+          saveCart();
+          updateCartBadge();
+          renderProducts();
+          renderCartDrawer();
+        } catch (err) {
+          if (errorBox) {
+            errorBox.textContent = err.message;
+            errorBox.classList.remove("hidden");
+          } else {
+            showToast(err.message);
+          }
+          if (submitBtn) submitBtn.disabled = false;
+        }
+      }
+
+      function escapeHtml(text) {
+        const div = document.createElement("div");
+        div.textContent = text;
+        return div.innerHTML;
+      }
+
+      function openCart() {
+        renderCartDrawer();
+        els.cartBackdrop.classList.add("open");
+        els.cartDrawer.classList.add("open");
+        els.cartDrawer.setAttribute("aria-hidden", "false");
+      }
+
+      function closeCart() {
+        els.cartBackdrop.classList.remove("open");
+        els.cartDrawer.classList.remove("open");
+        els.cartDrawer.setAttribute("aria-hidden", "true");
+      }
+
+      function setProductImage(productId, nextIndex) {
+        const product = PRODUCTS.find((p) => p.id === productId);
+        if (!product || !product.images || !product.images.length) return;
+        const total = product.images.length;
+        state.selectedImageIndex[productId] = ((nextIndex % total) + total) % total;
+        renderProducts();
+        if (state.galleryProductId === productId) {
+          renderGalleryModal();
+        }
+      }
+
+      function openGalleryModal(productId) {
+        const product = PRODUCTS.find((p) => p.id === productId);
+        if (!product || !product.images || !product.images.length) return;
+        state.galleryProductId = productId;
+        renderGalleryModal();
+        els.galleryModal.classList.add("open");
+        els.galleryModal.setAttribute("aria-hidden", "false");
+      }
+
+      function closeGalleryModal() {
+        state.galleryProductId = null;
+        els.galleryModal.classList.remove("open");
+        els.galleryModal.setAttribute("aria-hidden", "true");
+      }
+
+      function renderGalleryModal() {
+        const product = PRODUCTS.find((p) => p.id === state.galleryProductId);
+        if (!product || !product.images || !product.images.length) return;
+        const idx = (state.selectedImageIndex[product.id] || 0) % product.images.length;
+        const activeImg = product.images[idx];
+        els.galleryModalTitle.textContent = `${product.title} (${idx + 1} / ${product.images.length})`;
+        els.galleryModalStage.innerHTML = `
+          <img src="${activeImg.src}" alt="${activeImg.alt}" />
+          ${
+            product.images.length > 1
+              ? `
+                <button type="button" class="gallery-nav-btn prev" id="modalPrevBtn" aria-label="Previous angle">&lsaquo;</button>
+                <button type="button" class="gallery-nav-btn next" id="modalNextBtn" aria-label="Next angle">&rsaquo;</button>
+              `
+              : ""
+          }
+        `;
+        els.galleryModalThumbs.innerHTML = product.images
+          .map(
+            (img, i) => `
+          <button
+            type="button"
+            class="thumb-btn ${i === idx ? "active" : ""}"
+            data-modal-index="${i}"
+          >
+            <img src="${img.src}" alt="${img.label}" />
+            <span>${img.label}</span>
+          </button>
+        `
+          )
+          .join("");
+      }
+
+      // Event Listeners
+      els.menuToggle.addEventListener("click", () => {
+        const isOpen = els.mainNav.classList.toggle("open");
+        els.menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      els.mainNav.addEventListener("click", (event) => {
+        if (event.target.matches("a")) {
+          els.mainNav.classList.remove("open");
+          els.menuToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      function activateDealsView(event) {
+        if (event) event.preventDefault();
+        state.activeCategory = "all";
+        state.dealsOnly = true;
+        els.dealsOnlyToggle.checked = true;
+        renderCategories();
+        renderProducts();
+        document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+      }
+
+      els.dealsNavLink.addEventListener("click", activateDealsView);
+      els.footerDealsBtn.addEventListener("click", activateDealsView);
+
+      els.searchInput.addEventListener("input", (event) => {
+        state.searchQuery = event.target.value;
+        els.clearSearchBtn.classList.toggle("visible", state.searchQuery.length > 0);
+        renderProducts();
+      });
+
+      els.searchInput.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") {
+          document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+
+      els.clearSearchBtn.addEventListener("click", () => {
+        state.searchQuery = "";
+        els.searchInput.value = "";
+        els.clearSearchBtn.classList.remove("visible");
+        renderProducts();
+        els.searchInput.focus();
+      });
+
+      els.categoriesGrid.addEventListener("click", (event) => {
+        const card = event.target.closest("[data-category]");
+        if (!card) return;
+        selectCategory(card.getAttribute("data-category"), true);
+      });
+
+      els.filterPills.addEventListener("click", (event) => {
+        const pill = event.target.closest("[data-category]");
+        if (!pill) return;
+        selectCategory(pill.getAttribute("data-category"), false);
+      });
+
+      els.footerCategoryLinks.addEventListener("click", (event) => {
+        const btn = event.target.closest("[data-footer-category]");
+        if (!btn) return;
+        selectCategory(btn.getAttribute("data-footer-category"), true);
+      });
+
+      els.showAllCategoriesBtn.addEventListener("click", () => {
+        selectCategory("all", true);
+      });
+
+      els.dealsOnlyToggle.addEventListener("change", (event) => {
+        state.dealsOnly = event.target.checked;
+        renderProducts();
+      });
+
+      els.sortSelect.addEventListener("change", (event) => {
+        state.sortBy = event.target.value;
+        renderProducts();
+      });
+
+      els.productsGrid.addEventListener("click", (event) => {
+        const selectBtn = event.target.closest("[data-img-select]");
+        if (selectBtn) {
+          setProductImage(
+            selectBtn.getAttribute("data-img-select"),
+            Number(selectBtn.getAttribute("data-img-index"))
+          );
+          return;
+        }
+        const stepBtn = event.target.closest("[data-img-step]");
+        if (stepBtn) {
+          const prodId = stepBtn.getAttribute("data-img-step");
+          const current = state.selectedImageIndex[prodId] || 0;
+          setProductImage(prodId, current + Number(stepBtn.getAttribute("data-step")));
+          return;
+        }
+        const galleryBtn = event.target.closest("[data-open-gallery]");
+        if (galleryBtn) {
+          openGalleryModal(galleryBtn.getAttribute("data-open-gallery"));
+          return;
+        }
+        const addBtn = event.target.closest("[data-add-id]");
+        if (!addBtn) return;
+        addToCart(addBtn.getAttribute("data-add-id"), addBtn);
+      });
+
+      els.galleryModalStage.addEventListener("click", (event) => {
+        if (!state.galleryProductId) return;
+        const current = state.selectedImageIndex[state.galleryProductId] || 0;
+        if (event.target.closest("#modalPrevBtn")) {
+          setProductImage(state.galleryProductId, current - 1);
+        } else if (event.target.closest("#modalNextBtn")) {
+          setProductImage(state.galleryProductId, current + 1);
+        }
+      });
+
+      els.galleryModalThumbs.addEventListener("click", (event) => {
+        const btn = event.target.closest("[data-modal-index]");
+        if (!btn || !state.galleryProductId) return;
+        setProductImage(state.galleryProductId, Number(btn.getAttribute("data-modal-index")));
+      });
+
+      els.closeGalleryBtn.addEventListener("click", closeGalleryModal);
+      els.galleryModal.addEventListener("click", (event) => {
+        if (event.target === els.galleryModal) {
+          closeGalleryModal();
+        }
+      });
+
+      els.cartBody.addEventListener("click", (event) => {
+        const qtyBtn = event.target.closest("[data-qty-id]");
+        if (qtyBtn) {
+          changeCartQty(qtyBtn.getAttribute("data-qty-id"), Number(qtyBtn.getAttribute("data-delta")));
+          return;
+        }
+        const removeBtn = event.target.closest("[data-remove-id]");
+        if (removeBtn) {
+          removeCartItem(removeBtn.getAttribute("data-remove-id"));
+        }
+      });
+
+      els.openCartBtn.addEventListener("click", openCart);
+      els.closeCartBtn.addEventListener("click", closeCart);
+      els.cartBackdrop.addEventListener("click", closeCart);
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          if (els.authModal.classList.contains("open")) {
+            closeAuthModal();
+          } else if (els.galleryModal.classList.contains("open")) {
+            closeGalleryModal();
+          } else if (els.cartDrawer.classList.contains("open")) {
+            closeCart();
+          }
+        }
+      });
+
+      function updateAccountButton() {
+        if (state.user) {
+          const firstName = String(state.user.name || "Account").split(" ")[0];
+          els.accountBtnLabel.textContent = state.user.role === "admin" ? `${firstName} (Admin)` : firstName;
+        } else {
+          els.accountBtnLabel.textContent = "Login";
+        }
+      }
+
+      async function openAuthModal() {
+        if (state.user && window.location.protocol !== "file:") {
+          try {
+            const res = await fetch("/api/orders/my", { credentials: "same-origin" });
+            if (res.ok) {
+              const data = await res.json();
+              state.myOrders = data.orders || [];
+            }
+          } catch {
+            state.myOrders = [];
+          }
+        }
+        renderAuthModal();
+        els.authModal.classList.add("open");
+        els.authModal.setAttribute("aria-hidden", "false");
+      }
+
+      function closeAuthModal() {
+        els.authModal.classList.remove("open");
+        els.authModal.setAttribute("aria-hidden", "true");
+      }
+
+      function renderAuthModal() {
+        if (state.user) {
+          els.authModalTitle.textContent = `Welcome, ${state.user.name}`;
+          const ordersHtml = state.myOrders.length
+            ? state.myOrders
+                .map(
+                  (o) => `
+                <div class="admin-record-card" style="padding: 12px;">
+                  <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
+                    <strong style="color: var(--primary);">#${escapeHtml(o.orderCode)}</strong>
+                    <span class="status-pill ${escapeHtml(o.status.toLowerCase())}">${escapeHtml(o.status)}</span>
+                  </div>
+                  <div class="record-meta">${new Date(o.createdAt).toLocaleDateString()} &bull; ${formatPKR(o.total)} (${escapeHtml(o.paymentMethod)})</div>
+                  <div class="record-meta">${o.items.map((it) => `${it.qty}x ${escapeHtml(it.title)}`).join(", ")}</div>
+                </div>
+              `
+                )
+                .join("")
+            : `<p style="color: var(--text-muted); font-size: 0.9rem;">You haven't placed any orders yet.</p>`;
+
+          els.authModalBody.innerHTML = `
+            <div style="margin-bottom: 14px;">
+              <div style="font-size: 0.9rem; color: var(--text-muted);">
+                <strong>Email:</strong> ${escapeHtml(state.user.email)}<br />
+                <strong>Phone:</strong> ${escapeHtml(state.user.phone || "Not set")}
+              </div>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px;">
+                ${state.user.role === "admin" ? `<a href="/admin" class="btn btn-primary btn-sm">Open Admin Dashboard</a>` : ""}
+                <button type="button" class="btn btn-outline btn-sm" id="logoutUserBtn">Logout</button>
+              </div>
+            </div>
+            <h4 style="margin: 14px 0 8px; color: var(--primary);">My Orders (${state.myOrders.length})</h4>
+            <div class="admin-cards-stack">${ordersHtml}</div>
+          `;
+          document.getElementById("logoutUserBtn").addEventListener("click", async () => {
+            await fetch("/api/auth/logout", { method: "POST", credentials: "same-origin" });
+            state.user = null;
+            state.myOrders = [];
+            updateAccountButton();
+            renderAuthModal();
+            showToast("Logged out");
+          });
+          return;
+        }
+
+        els.authModalTitle.textContent = state.authTab === "register" ? "Create Dreamcart.pk Account" : "Customer Login";
+        els.authModalBody.innerHTML = `
+          <div class="auth-tabs">
+            <button type="button" class="pill-btn ${state.authTab === "login" ? "active" : ""}" data-auth-tab="login">Login</button>
+            <button type="button" class="pill-btn ${state.authTab === "register" ? "active" : ""}" data-auth-tab="register">Register</button>
+          </div>
+          ${
+            state.authTab === "login"
+              ? `
+                <form id="customerLoginForm" class="checkout-form">
+                  <div class="form-field">
+                    <label for="loginEmail">Email</label>
+                    <input id="loginEmail" name="email" type="email" required placeholder="you@example.com" />
+                  </div>
+                  <div class="form-field">
+                    <label for="loginPassword">Password</label>
+                    <input id="loginPassword" name="password" type="password" required placeholder="Enter your password" />
+                  </div>
+                  <div id="authErrorBox" class="form-error hidden"></div>
+                  <button type="submit" class="btn btn-primary">Login</button>
+                </form>
+              `
+              : `
+                <form id="customerRegisterForm" class="checkout-form">
+                  <div class="form-field">
+                    <label for="regName">Full Name</label>
+                    <input id="regName" name="name" type="text" required placeholder="Ayesha Khan" />
+                  </div>
+                  <div class="form-field">
+                    <label for="regEmail">Email</label>
+                    <input id="regEmail" name="email" type="email" required placeholder="you@example.com" />
+                  </div>
+                  <div class="form-field">
+                    <label for="regPhone">Phone Number</label>
+                    <input id="regPhone" name="phone" type="tel" required placeholder="03XX-XXXXXXX" />
+                  </div>
+                  <div class="form-field">
+                    <label for="regCity">City</label>
+                    <input id="regCity" name="city" type="text" placeholder="Lahore, Karachi, Islamabad..." />
+                  </div>
+                  <div class="form-field">
+                    <label for="regPassword">Password (min 6 chars)</label>
+                    <input id="regPassword" name="password" type="password" minlength="6" required placeholder="Create password" />
+                  </div>
+                  <div id="authErrorBox" class="form-error hidden"></div>
+                  <button type="submit" class="btn btn-primary">Create Account</button>
+                </form>
+              `
+          }
+        `;
+
+        els.authModalBody.querySelectorAll("[data-auth-tab]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.authTab = btn.getAttribute("data-auth-tab");
+            renderAuthModal();
+          });
+        });
+
+        const loginForm = document.getElementById("customerLoginForm");
+        if (loginForm) {
+          loginForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const errBox = document.getElementById("authErrorBox");
+            errBox.classList.add("hidden");
+            const fd = new FormData(e.target);
+            try {
+              const res = await fetch("/api/auth/login", {
+                method: "POST",
+                credentials: "same-origin",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ email: fd.get("email"), password: fd.get("password") })
+              });
+              const data = await res.json().catch(() => ({}));
+              if (!res.ok) throw new Error(data.error || "Login failed");
+              state.user = data.user;
+              updateAccountButton();
+              showToast(`Welcome back, ${state.user.name}`);
+              await openAuthModal();
+            } catch (err) {
+              errBox.textContent = err.message;
+              errBox.classList.remove("hidden");
+            }
+          });
+        }
+
+        const regForm = document.getElementById("customerRegisterForm");
+        if (regForm) {
+          regForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const errBox = document.getElementById("authErrorBox");
+            errBox.classList.add("hidden");
+            const fd = new FormData(e.target);
+            try {
+              const res = await fetch("/api/auth/register", {
+                method: "POST",
+                credentials: "same-origin",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  name: fd.get("name"),
+                  email: fd.get("email"),
+                  phone: fd.get("phone"),
+                  city: fd.get("city"),
+                  password: fd.get("password")
+                })
+              });
+              const data = await res.json().catch(() => ({}));
+              if (!res.ok) throw new Error(data.error || "Registration failed");
+              state.user = data.user;
+              updateAccountButton();
+              showToast(`Account created! Welcome, ${state.user.name}`);
+              await openAuthModal();
+            } catch (err) {
+              errBox.textContent = err.message;
+              errBox.classList.remove("hidden");
+            }
+          });
+        }
+      }
+
+      els.accountBtn.addEventListener("click", openAuthModal);
+      els.closeAuthBtn.addEventListener("click", closeAuthModal);
+      els.authModal.addEventListener("click", (event) => {
+        if (event.target === els.authModal) closeAuthModal();
+      });
+
+      async function hydrateFromBackend() {
+        if (window.location.protocol === "file:") return;
+        try {
+          const [catRes, prodRes, meRes] = await Promise.all([
+            fetch("/api/categories", { credentials: "same-origin" }),
+            fetch("/api/products", { credentials: "same-origin" }),
+            fetch("/api/auth/me", { credentials: "same-origin" })
+          ]);
+          if (catRes.ok) {
+            const catData = await catRes.json();
+            if (Array.isArray(catData.categories) && catData.categories.length) {
+              CATEGORIES = [{ id: "all", name: "All Categories", icon: "✨" }, ...catData.categories];
+            }
+          }
+          if (prodRes.ok) {
+            const prodData = await prodRes.json();
+            if (Array.isArray(prodData.products)) {
+              PRODUCTS = prodData.products;
+            }
+          }
+          if (meRes.ok) {
+            const meData = await meRes.json();
+            state.user = meData.user || null;
+          }
+          updateAccountButton();
+          renderCategories();
+          renderProducts();
+          updateCartBadge();
+        } catch {
+          // Keep offline fallback if backend unreachable
+        }
+      }
+
+      // Initial render + live backend sync
+      updateAccountButton();
+      renderCategories();
+      renderProducts();
+      updateCartBadge();
+      hydrateFromBackend();
+    })();
+  </script>
+</body>
+</html>
